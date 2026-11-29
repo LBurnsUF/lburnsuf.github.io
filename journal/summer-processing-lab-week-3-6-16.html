@@ -33,7 +33,7 @@ Parameters:
 60-80nm SiO2 ~ 70nm = 7 * 10^-8
 4000rpm for 60 sec with AV1512 -&gt; ~1.2 µm
 2 minute post bake | b = 0.9, slightly increases solubility change - "Principles of Lithography" (H. J. Levinson, SPIE Press)
-absorption (α): ~0.45
+absorption (α): ~0.55
 D_0: 75 mJ/cm^2 based on experimental resolution falloff.
 
 Thompson, L. F., Willson, C. G., &amp; Bowden, M. J. (1994). Introduction to microlithography. American Chemical Society.</pre>
@@ -53,7 +53,7 @@ Reff = ((0.07595 - 0.44487 * e^(4i * pi * 1.46 * 7 * 10^-8/400nm)/(1 - 0.07595 *
      = (0.5198 + 0.0307i)/(1.0337 + 0.0023i))^2 = 0.2537
 
 D = 0.9 * 75 mJ/cm^2 * (1 + 0.2537*e^(-0.55 * 10^6 * 1.2 * 10^-6))
-D = 0.9 * 75 mJ/cm^2 * (1 + 0.2537*e^(-0.54))
+D = 0.9 * 75 mJ/cm^2 * (1 + 0.2537*e^(-0.66))
 D = 0.9 * 75 * (1.13112518) = 76.35095
 
 t = 76.35095/E
